@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d131b;
+    color: #e2e8f0;
+    font-family: 'Roboto Mono', 'Courier New', Courier, monospace;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.logo-img {
+    height: 60px;
+    background-color: transparent;
+    object-fit: contain;
+}
+
+.header-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.main-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-grow: 1;
+}
+
+.bio-section {
+    flex: 1;
+    max-width: 650px;
+    margin-right: 40px;
+    margin-top: 20px;
+}
+
+.bio-text {
+    font-size: 1.5rem;
+    line-height: 1.5;
+    color: #cbd5e1;
+}
+
+.profile-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-img {
+    width: 250px;
+    height: 400px;
+    object-fit: cover;
+    background-color: #1e293b; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    margin-bottom: 10px;
+}
+
+.profile-caption {
+    font-size: 0.9rem;
+    color: #94a3b8;
+    margin-top: 5px;
+}
+
+.action-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    padding-bottom: 40px;
+}
+
+.action-btn {
+    background-color: #991b1b;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    margin-bottom: 20px;
+}
+
+.action-btn:hover {
+    background-color: #b91c1c;
+    transform: scale(1.05);
+}
+
+.action-btn:active {
+    transform: scale(0.95);
+}
+
+.hidden-image-container {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.5s ease, opacity 0.5s ease;
+}
+
+.hidden-image-container.show {
+    max-height: 600px;
+    opacity: 1;
+}
+
+.hidden-img {
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+    background-color: #334155;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
